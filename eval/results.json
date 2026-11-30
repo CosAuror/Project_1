@@ -1,0 +1,8 @@
+{
+  "provider": "ollama",
+  "hit_rate@k": 1.0,
+  "answer_acc": 1.0,
+  "faithfulness": 0.875,
+  "fallback_ok": 1.0,
+  "n": 10
+}

@@ -1,0 +1,9 @@
+.venv/
+data/
+__pycache__/
+*.pyc
+*.log
+.env
+.pytest_cache/
+.DS_Store
+PROMPT.md

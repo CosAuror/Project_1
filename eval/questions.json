@@ -1,0 +1,12 @@
+[
+  {"q": "Сколько дней отпуска положено сотруднику в год?", "expect_source": "vacation_policy", "expect_keywords": ["28"]},
+  {"q": "За сколько дней нужно подать заявление на отпуск?", "expect_source": "vacation_policy", "expect_keywords": ["14"]},
+  {"q": "Сколько дней отпуска можно перенести на следующий год?", "expect_source": "vacation_policy", "expect_keywords": ["10"]},
+  {"q": "До какого часа нужно сообщить руководителю о болезни?", "expect_source": "vacation_policy", "expect_keywords": ["10:00"]},
+  {"q": "Сколько дней в неделю можно работать удалённо?", "expect_source": "remote_work", "expect_keywords": ["3"]},
+  {"q": "Какие дни обязательны для присутствия в офисе?", "expect_source": "remote_work", "expect_keywords": ["вторник", "четверг"]},
+  {"q": "Какая компенсация интернета при удалённой работе?", "expect_source": "remote_work", "expect_keywords": ["1500"]},
+  {"q": "Какой бюджет на обучение у сотрудника?", "expect_source": "remote_work", "expect_keywords": ["50000"]},
+  {"q": "Какой курс акций у компании на бирже?", "expect_source": null, "expect_keywords": []},
+  {"q": "Как приготовить борщ?", "expect_source": null, "expect_keywords": []}
+]
